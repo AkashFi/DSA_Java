@@ -12,6 +12,7 @@ public class BacktrackingArray {
         changeArray(arr, i+1, val+1);
         arr[i] = arr[i]-2;
     }
+    // print an array
     public static void printArray(int arr[]) {
         for(int i=0; i<arr.length; i++) {
             System.out.print(arr[i]+" ");
